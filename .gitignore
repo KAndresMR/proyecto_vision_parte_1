@@ -1,0 +1,27 @@
+# CMake
+/build
+/CMakeFiles
+/CMakeCache.txt
+*.cmake
+
+# Compilados
+build/
+*.o
+*.out
+
+# Python
+venv-denoise/
+__pycache__/
+*.pyc
+
+# Pesos de modelos
+*.pth
+*.pt
+*.onnx
+*.h5
+
+# MacOS
+.DS_Store
+
+# Outputs
+outputs/
