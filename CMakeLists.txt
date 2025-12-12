@@ -12,6 +12,7 @@ include_directories(${OpenCV_INCLUDE_DIRS})
 add_executable(VisionProyecto 
     src/main.cpp
     src/processing/log.cpp
+    src/services/processing_service.cpp
 
 )
 target_link_libraries(VisionProyecto ${OpenCV_LIBS} ${ITK_LIBRARIES})
